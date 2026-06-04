@@ -1,0 +1,10 @@
+{
+  "name": "OLIVEYOUNG Shopping List 0605",
+  "short_name": "OLIVEYOUNG",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#b4ff00",
+  "theme_color": "#b4ff00",
+  "orientation": "portrait",
+  "icons": []
+}
